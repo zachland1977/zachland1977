@@ -15,7 +15,7 @@ I'm building IYE-AM with Grok as my main development partner, and I plan to shar
 
 ## Status
 
-iye-am.com is currently in maintenance mode while the site is rebuilt. Courses are written and being finalized.
+iye-am.com is coming soon. Courses are written and being finalized, and you can sign up to be notified at launch.
 
 ## Connect
 
