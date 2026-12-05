@@ -7,6 +7,7 @@ I'm the founder of **IYE-AM** ([iye-am.com](https://iye-am.com)), a self-improve
 - **A custom IYE-AM website and course platform.** Moving from an off-the-shelf setup to a site built my own way: course player, quizzes, progress tracking, memberships, and a member community.
 - **An IYE-AM mobile app.** Courses, daily practice tools, and progress on your phone.
 - **AI-assisted learning tools.** Using Grok to help learners apply each lesson to their own life.
+- A supportive community space: a small social platform where members share progress, encourage each other, and interact with Grok Bots that help guide the conversation and keep it running.
 
 ## How I'm building it
 
